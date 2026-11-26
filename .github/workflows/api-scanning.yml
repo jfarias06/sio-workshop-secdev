@@ -1,5 +1,6 @@
 name: CI - DAST API scanning
 on:
+  workflow_dispatch:
   push:
     branches: [ step5 ]
     paths:
